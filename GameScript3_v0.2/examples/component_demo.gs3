@@ -1,0 +1,44 @@
+// GameScript3 v0.2 component and script demo
+
+script SpinnerMotion {
+    start {
+        log("Spinner script started!")
+    }
+    update {
+        // degrees per second
+        rotate(0, 90, 0)
+    }
+}
+
+script BobbingMotion {
+    update {
+        // units per second
+        move(0, 0, 0.35)
+    }
+}
+
+object Spinner {
+    add Transform
+    add BoxCollider
+    script SpinnerMotion
+    transform {
+        position = (0, 0, 0)
+        scale = (1, 1, 1)
+    }
+}
+
+object FloatingCube {
+    add Transform
+    add Rigidbody
+    script BobbingMotion
+    transform {
+        position = (3, 0, 0)
+        scale = (0.6, 0.6, 0.6)
+    }
+}
+
+camera MainCamera {
+    position = (0, -12, 5)
+    look_at = Spinner
+    fov = 70
+}
