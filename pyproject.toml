@@ -1,0 +1,24 @@
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamescript3"
+version = "0.6.0"
+description = "GameScript3 programming language and game engine"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "lark>=1.1.9",
+    "panda3d>=1.10.14"
+]
+
+[project.scripts]
+gs3 = "gs3.__main__:main"
+
+[tool.setuptools]
+packages = ["gs3"]
+
+[tool.setuptools.package-data]
+gs3 = ["grammar.lark"]
