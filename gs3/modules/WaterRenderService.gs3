@@ -1,0 +1,5 @@
+// GameScript3 built-in module: WaterRenderService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract WaterRenderService
+// Optional alias: extract WaterRenderService alias CustomName
+module WaterRenderService

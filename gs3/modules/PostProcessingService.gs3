@@ -1,0 +1,5 @@
+// GameScript3 built-in module: PostProcessingService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract PostProcessingService
+// Optional alias: extract PostProcessingService alias CustomName
+module PostProcessingService

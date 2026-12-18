@@ -1,0 +1,44 @@
+// GameScript3 v0.5.0 graphics foundation demo
+extract GraphicsService alias Graphics
+extract ShaderService alias Shaders
+extract MaterialService alias Materials
+extract LightingService alias Lighting
+extract ShadowService alias Shadows
+extract RenderService alias Renderer
+
+vars string graphicsPreset = "balanced"
+vars float sunIntensity = 2.0
+
+object DemoCube {
+    model = "models/box"
+    transform {
+        position = (0, 0, 0)
+        rotation = (0, 0, 0)
+        scale = (2, 2, 2)
+    }
+    add Transform
+}
+
+script GraphicsSetup {
+    start {
+        log("GameScript3 graphics demo starting")
+        Graphics.set_quality("balanced")
+        Graphics.set_resolution(1280, 720)
+        Graphics.enable_shadows(true)
+        Graphics.enable_bloom(false)
+
+        Shaders.load("shaders/planet_surface")
+        Materials.create("Hull")
+        Materials.set_metallic("Hull", 0.8)
+        Materials.set_roughness("Hull", 0.25)
+
+        Lighting.create_directional("Sun", 2.0)
+        Lighting.set_intensity("Sun", 2.0)
+        Shadows.set_resolution(2048)
+        Shadows.set_distance(500)
+        Shadows.enable_cascades(true)
+
+        Renderer.set_background(0.01, 0.02, 0.06)
+        log("Graphics services initialized")
+    }
+}

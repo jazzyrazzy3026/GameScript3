@@ -1,0 +1,5 @@
+// GameScript3 built-in module: MeshService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract MeshService
+// Optional alias: extract MeshService alias CustomName
+module MeshService

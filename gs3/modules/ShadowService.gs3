@@ -1,0 +1,5 @@
+// GameScript3 built-in module: ShadowService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract ShadowService
+// Optional alias: extract ShadowService alias CustomName
+module ShadowService

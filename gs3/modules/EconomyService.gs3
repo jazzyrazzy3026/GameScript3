@@ -1,0 +1,5 @@
+// GameScript3 built-in module: EconomyService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract EconomyService
+// Optional alias: extract EconomyService alias CustomName
+module EconomyService

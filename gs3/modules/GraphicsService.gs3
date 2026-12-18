@@ -1,0 +1,5 @@
+// GameScript3 built-in module: GraphicsService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract GraphicsService
+// Optional alias: extract GraphicsService alias CustomName
+module GraphicsService
