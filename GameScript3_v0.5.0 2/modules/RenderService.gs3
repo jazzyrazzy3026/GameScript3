@@ -1,5 +1,0 @@
-// GameScript3 built-in module: RenderService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract RenderService
-// Optional alias: extract RenderService alias CustomName
-module RenderService

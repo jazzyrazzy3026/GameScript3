@@ -1,5 +1,0 @@
-// GameScript3 built-in module: MaterialService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract MaterialService
-// Optional alias: extract MaterialService alias CustomName
-module MaterialService

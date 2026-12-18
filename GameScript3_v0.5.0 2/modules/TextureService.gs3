@@ -1,5 +1,0 @@
-// GameScript3 built-in module: TextureService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract TextureService
-// Optional alias: extract TextureService alias CustomName
-module TextureService

@@ -1,5 +1,0 @@
-// GameScript3 built-in module: GraphicsQualityService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract GraphicsQualityService
-// Optional alias: extract GraphicsQualityService alias CustomName
-module GraphicsQualityService

@@ -1,5 +1,0 @@
-// GameScript3 built-in module: CloudRenderService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract CloudRenderService
-// Optional alias: extract CloudRenderService alias CustomName
-module CloudRenderService

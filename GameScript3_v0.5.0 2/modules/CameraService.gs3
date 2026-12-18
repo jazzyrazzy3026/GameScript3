@@ -1,5 +1,0 @@
-// GameScript3 built-in module: CameraService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract CameraService
-// Optional alias: extract CameraService alias CustomName
-module CameraService
