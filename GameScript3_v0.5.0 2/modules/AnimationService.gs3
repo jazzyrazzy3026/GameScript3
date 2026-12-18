@@ -1,0 +1,5 @@
+// GameScript3 built-in module: AnimationService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract AnimationService
+// Optional alias: extract AnimationService alias CustomName
+module AnimationService

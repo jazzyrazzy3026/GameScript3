@@ -1,0 +1,5 @@
+// GameScript3 built-in module: NavigationService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract NavigationService
+// Optional alias: extract NavigationService alias CustomName
+module NavigationService

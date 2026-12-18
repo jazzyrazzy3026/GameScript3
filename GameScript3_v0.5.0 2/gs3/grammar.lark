@@ -1,0 +1,40 @@
+start: statement*
+
+?statement: extract_stmt
+          | vars_stmt
+          | object_decl
+          | script_decl
+
+extract_stmt: "extract" NAME ["alias" NAME]
+vars_stmt: "vars" [TYPE] NAME "=" value
+
+object_decl: "object" NAME "{" object_item* "}"
+?object_item: model_stmt | add_stmt | transform_block
+model_stmt: "model" "=" ESCAPED_STRING
+add_stmt: "add" NAME
+transform_block: "transform" "{" transform_item* "}"
+?transform_item: vector_stmt
+vector_stmt: NAME "=" vector
+vector: "(" SIGNED_NUMBER "," SIGNED_NUMBER "," SIGNED_NUMBER ")"
+
+script_decl: "script" NAME "{" event_block* "}"
+event_block: EVENT "{" action* "}"
+?action: call_stmt
+call_stmt: qualified_name "(" [arguments] ")"
+qualified_name: NAME ("." NAME)*
+arguments: value ("," value)*
+?value: ESCAPED_STRING -> string_value
+      | SIGNED_NUMBER -> number_value
+      | "true" -> true_value
+      | "false" -> false_value
+      | "null" -> null_value
+      | NAME -> name_value
+
+TYPE: "int" | "float" | "string" | "bool"
+EVENT: "start" | "update" | "fixed_update" | "destroy"
+NAME: /[A-Za-z_][A-Za-z0-9_]*/
+%import common.ESCAPED_STRING
+%import common.SIGNED_NUMBER
+%import common.WS
+%ignore WS
+%ignore /\/\/[^\n]*/

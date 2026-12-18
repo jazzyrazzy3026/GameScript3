@@ -1,0 +1,5 @@
+// GameScript3 built-in module: NetworkingService
+// Runtime implementation is registered in gs3/services.py.
+// Import with: extract NetworkingService
+// Optional alias: extract NetworkingService alias CustomName
+module NetworkingService
