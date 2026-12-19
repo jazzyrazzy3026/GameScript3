@@ -1,0 +1,1 @@
+pub fn storage_root() -> std::path::PathBuf { std::env::var_os("GS3_STORAGE").map(Into::into).unwrap_or_else(|| "./gs3-storage".into()) }

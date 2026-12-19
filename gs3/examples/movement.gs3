@@ -1,0 +1,3 @@
+vars float speed = 5.0
+object Player { model "models/player" position (0, 0, 0) }
+Player.Script Movement { start { log("Player initialized") } update { } }

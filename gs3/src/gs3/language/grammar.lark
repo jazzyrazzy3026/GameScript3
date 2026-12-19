@@ -1,0 +1,30 @@
+start: statement*
+?statement: import_stmt | var_decl | object_decl | script_decl | expr_stmt
+import_stmt: "extract" NAME ("alias" NAME)?
+var_decl: "vars" TYPE NAME "=" expr
+object_decl: "object" NAME "{" object_member* "}"
+?object_member: model_stmt | position_stmt
+model_stmt: "model" STRING
+position_stmt: "position" "(" expr "," expr "," expr ")"
+script_decl: NAME "." "Script" NAME "{" lifecycle* "}"
+lifecycle: LIFECYCLE "{" statement* "}"
+?expr_stmt: call
+?expr: comparison
+?comparison: sum (COMP sum)*
+?sum: term (ADD term)*
+?term: atom (MUL atom)*
+?atom: call | NUMBER -> number | STRING -> string | "true" -> true | "false" -> false | NAME -> variable | "(" expr ")"
+call: NAME "(" [arguments] ")"
+arguments: expr ("," expr)*
+TYPE: "float" | "int" | "string" | "bool"
+LIFECYCLE.2: "start" | "update" | "fixed_update" | "destroy"
+COMP: "==" | "!=" | "<=" | ">=" | "<" | ">"
+ADD: "+" | "-"
+MUL: "*" | "/" | "%"
+NAME: /[A-Za-z_][A-Za-z0-9_]*/
+NUMBER: /[0-9]+(\.[0-9]+)?/
+STRING: /"([^"\\]|\\.)*"/ | /'([^'\\]|\\.)*'/
+%import common.WS
+%ignore WS
+%ignore /#[^\n]*/
+%ignore /\/\/[^\n]*/

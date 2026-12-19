@@ -1,0 +1,4 @@
+object Player {
+ model "models/player"
+ position (0, 0, 0)
+}

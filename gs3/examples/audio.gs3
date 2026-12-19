@@ -1,0 +1,2 @@
+extract AudioService alias Audio
+log("Audio service registered")

@@ -1,0 +1,3 @@
+extract TerrainRenderService alias Terrain
+extract NoiseService
+log("Terrain services registered")

@@ -1,0 +1,2 @@
+extract NetworkingService alias Network
+log("Networking foundation loaded")
