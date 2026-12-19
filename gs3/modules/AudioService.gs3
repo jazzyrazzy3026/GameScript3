@@ -1,5 +1,0 @@
-// GameScript3 built-in module: AudioService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract AudioService
-// Optional alias: extract AudioService alias CustomName
-module AudioService

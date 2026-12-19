@@ -1,5 +1,0 @@
-// GameScript3 built-in module: ShaderService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract ShaderService
-// Optional alias: extract ShaderService alias CustomName
-module ShaderService

@@ -1,5 +1,0 @@
-// GameScript3 built-in module: MiningService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract MiningService
-// Optional alias: extract MiningService alias CustomName
-module MiningService

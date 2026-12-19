@@ -1,5 +1,0 @@
-// GameScript3 built-in module: CharacterService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract CharacterService
-// Optional alias: extract CharacterService alias CustomName
-module CharacterService

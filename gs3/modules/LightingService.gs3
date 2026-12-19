@@ -1,5 +1,0 @@
-// GameScript3 built-in module: LightingService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract LightingService
-// Optional alias: extract LightingService alias CustomName
-module LightingService

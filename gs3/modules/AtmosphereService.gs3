@@ -1,5 +1,0 @@
-// GameScript3 built-in module: AtmosphereService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract AtmosphereService
-// Optional alias: extract AtmosphereService alias CustomName
-module AtmosphereService

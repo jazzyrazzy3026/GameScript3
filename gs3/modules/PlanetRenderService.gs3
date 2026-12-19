@@ -1,5 +1,0 @@
-// GameScript3 built-in module: PlanetRenderService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract PlanetRenderService
-// Optional alias: extract PlanetRenderService alias CustomName
-module PlanetRenderService

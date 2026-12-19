@@ -1,5 +1,0 @@
-// GameScript3 built-in module: WeaponService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract WeaponService
-// Optional alias: extract WeaponService alias CustomName
-module WeaponService

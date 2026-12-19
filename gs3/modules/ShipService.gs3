@@ -1,5 +1,0 @@
-// GameScript3 built-in module: ShipService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract ShipService
-// Optional alias: extract ShipService alias CustomName
-module ShipService

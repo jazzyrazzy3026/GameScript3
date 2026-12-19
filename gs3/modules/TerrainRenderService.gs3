@@ -1,5 +1,0 @@
-// GameScript3 built-in module: TerrainRenderService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract TerrainRenderService
-// Optional alias: extract TerrainRenderService alias CustomName
-module TerrainRenderService

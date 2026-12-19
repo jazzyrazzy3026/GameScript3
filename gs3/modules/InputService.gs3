@@ -1,5 +1,0 @@
-// GameScript3 built-in module: InputService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract InputService
-// Optional alias: extract InputService alias CustomName
-module InputService

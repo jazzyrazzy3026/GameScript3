@@ -1,5 +1,0 @@
-// GameScript3 built-in module: MissionService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract MissionService
-// Optional alias: extract MissionService alias CustomName
-module MissionService

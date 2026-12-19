@@ -1,5 +1,0 @@
-// GameScript3 built-in module: InventoryService
-// Runtime implementation is registered in gs3/services.py.
-// Import with: extract InventoryService
-// Optional alias: extract InventoryService alias CustomName
-module InventoryService
